@@ -24,14 +24,14 @@
 
 ### Featured Projects
 
-| Project | Description | Tech |
-| --- | --- | --- |
-| [**LifeSpan AI**](https://github.com/gunanaidu1430-web/lifespan-ai) | Deep learning healthcare system for lifespan prediction, risk analysis, recommendations & history | Python, Flask, TensorFlow, SQLite/MySQL |
-| [**Studio Amara**](https://github.com/gunanaidu1430-web/studio-amara) | Web design & styling project | CSS |
-| [**Loka Frontend**](https://github.com/gunanaidu1430-web/loka-frontend) | Frontend application for Loka | JavaScript |
-| [**Loka Backend**](https://github.com/gunanaidu1430-web/loka-backend) | Backend service for Loka | Java |
-| [**Nani's Wisdom API**](https://github.com/gunanaidu1430-web/nanis-wisdom-api) | JavaScript API project | JavaScript |
-| [**Frontend**](https://github.com/gunanaidu1430-web/frontend) / [**Backend**](https://github.com/gunanaidu1430-web/backend) | Full-stack web project | JavaScript / Java |
+| Project | Description | Tech | Live Demo |
+| --- | --- | --- | --- |
+| [**LifeSpan AI**](https://github.com/gunanaidu1430-web/lifespan-ai) | Deep learning healthcare system for lifespan prediction, risk analysis, recommendations & history | Python, Flask, TensorFlow, SQLite/MySQL | [Live App](https://lifespan-ai.onrender.com) |
+| [**Studio Amara**](https://github.com/gunanaidu1430-web/studio-amara) | Web design & styling project | HTML, CSS, JavaScript | [Live Site](https://gunanaidu1430-web.github.io/studio-amara/) |
+| [**Loka Frontend**](https://github.com/gunanaidu1430-web/loka-frontend) | Frontend application for Loka | React, JavaScript | [Live App](https://loka-frontend-b9yb.onrender.com) |
+| [**Loka Backend**](https://github.com/gunanaidu1430-web/loka-backend) | Unified backend service for Loka | Java 17, Spring Boot, PostgreSQL | [API](https://loka-backend-rnjq.onrender.com) |
+| [**Nani's Wisdom API**](https://github.com/gunanaidu1430-web/nanis-wisdom-api) | JavaScript REST API project | Node.js, Express | [API](https://nanis-wisdom-api.onrender.com) |
+| [**Frontend**](https://github.com/gunanaidu1430-web/frontend) / [**Backend**](https://github.com/gunanaidu1430-web/backend) | Microservices & legacy frontend source | JavaScript / Java Spring Cloud | — |
 
 ---
 
