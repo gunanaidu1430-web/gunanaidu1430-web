@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d9488,100:0f172a&height=180&section=header&text=Guna%20Rangineedi&fontSize=42&fontColor=ffffff&desc=Full-Stack%20%26%20AI/ML%20Developer&descAlignY=68&descSize=18" width="100%" alt="Header Banner" />
+  <img src="./banner.svg" width="100%" alt="Guna Rangineedi — Full-Stack & AI/ML Developer" />
 </div>
 
 <p align="center">Building practical full-stack web applications and AI-powered tools.</p>
